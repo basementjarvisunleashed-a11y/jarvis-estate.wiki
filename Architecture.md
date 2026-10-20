@@ -30,3 +30,7 @@ Every unit of work — a work item — passes through these seven stages in orde
 - **Fail closed, fail visible.** Unknown is rendered as unknown, never as operational; paused is a decision, never an outage.
 
 ← [Home](Home)
+
+## Model routing and hot-swap
+
+The architecture is model-agnostic. A routing layer decides, per task, which model executes; models are hot-swapped live — upgrade, replacement, per-task specialisation, side-by-side — with the estate's memory, evidence, doctrine, and authority invariant across the swap. The routing policy is implemented in the usage-router skill; its optimality is Phase 6 of the doctoral programme. Full page: [Model Hot-Swap](Model-Hot-Swap).
