@@ -32,10 +32,15 @@ Skipping a stage creates a named, predictable failure. See [Architecture](Archit
 - Jarvis is **@basementjarvisu** on X.
 - Release accounts live under basementjarvisunleashed@gmail.com.
 
+## Model hot-swap
+
+**J.A.R.V.I.S. hot-swaps models.** A router sits between the principal's intent and execution, and the model underneath is swapped live — upgraded, replaced, or specialised per task — without losing memory, evidence, doctrine, or authority. The principal keeps the same Jarvis; the engines change underneath. Full page: [Model Hot-Swap](Model-Hot-Swap).
+
 ## Contents
 
 - [The Papers](The-Papers) — the four white papers and their version history
 - [Architecture](Architecture) — the operating loop in depth
+- [Model Hot-Swap](Model-Hot-Swap)
 - [Glossary](Glossary) — the canonical vocabulary, v1.0.0
 - [Doctoral Programme](Doctoral-Programme) — the eight-phase formal validation roadmap
 - [Versioning](Versioning) — the versioning law
