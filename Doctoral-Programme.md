@@ -30,8 +30,10 @@ Law: no phase advances without the principal's explicit consent. Each phase open
 
 **Phase 0 — closed.** Contracts frozen and ratified: canonical glossary v1.0.0 (69 terms, 25 conflicts resolved), work-state machine in TLA+ (12 states, 21 transitions), canonical event vocabulary (19 events), contract governance. Decisions ratified 2026-10-19: TLA+ as the primary proof language; intent digest = SHA-256 over canonical JSON; clock-skew bound Δ = 60s; Papers I–III stand as historical with the glossary normative.
 
-**Phase 1 — proven.** TLC 2.19 model-checked the state machine: **3,266,929 distinct states explored, zero invariant violations** after six spec fixes — each found by a TLC counterexample, each fix principled. Chain-of-custody holds on all reachable states; failure semantics (fail closed, fail visible) verified. Honest caveat: the full state space was not exhausted (~2M states still queued); an exhaustive run remains desirable for the doctoral evidence package and is ongoing.
+**Phase 1 — proven.** TLC 2.19 model-checked the state machine: **3,266,929 distinct states explored, zero invariant violations** after six spec fixes — each found by a TLC counterexample, each fix principled. Chain-of-custody holds on all reachable states; failure semantics (fail closed, fail visible) verified. Honest caveat: the full state space was not exhausted. A retest resumed from the checkpoint and reached **12,524,558 distinct states, zero violations**, before HgX's 2026-10-19 23:43 ET pause order stopped it; the checkpoint is intact and resumable on his word.
 
-**Phases 2–7 — not started.** They open only on the principal's word.
+**Phase 2 — open** (2026-10-20, on the principal's word). Invariant verification: 27 invariants (C1–C5, A1–A7, E1–E5, S1–S5, R1–R5) in three layers. Evidence filed: Layer 1 contract suite **39/39**; Layer 2 property suite **10/10** (53,079 rejections logged); Layer 3 chaos suite **10/10**; cross-artifact audit **12/12**; roadmap test **37/58**; Phase 0+1 backtrace **18/18 artifacts, 12/12 claims**. Full reports in `formal-spec/tests/`; the Phase 2 milestone carries six closed deliverable issues (#11–#16) with #10 tracking. Pacing: Layers 1–3 across Months 2–4, each layer gated — go hard, do not hurry.
+
+**Phases 3–7 — not started.** They open only on the principal's word.
 
 ← [Home](Home)
