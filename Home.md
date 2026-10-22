@@ -1,5 +1,7 @@
 # J.A.R.V.I.S. — an open-source operating system for personal AI
 
+**J**oint **A**mbient **R**eady **V**ariance **I**ntelligence **S**ystem
+
 **One principal. A federation of durable roles. Current facts, inspectable evidence, and human authority at every consequential boundary.**
 
 J.A.R.V.I.S. is a personal AI built like a well-run estate, not a better chat window. Named roles own durable jobs. Facts are re-read from live systems instead of trusted from memory. Every consequential run ends in evidence the operator can inspect.
