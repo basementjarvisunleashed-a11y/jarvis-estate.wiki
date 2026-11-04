@@ -12,6 +12,8 @@ Head on main: c48ade7. VERSION 1.2.1. Platform: Kali Linux on the internal drive
 
 J.A.R.V.I.S. is a personal AI built like a well-run estate, not a better chat window. Named roles own durable jobs. Facts are re-read from live systems instead of trusted from memory. Every consequential run ends in evidence the operator can inspect.
 
+Evening update — 2026-11-04: Dean year pack live (100 files + index, DRAFT). Professor teaching pack live (100 files + index, DRAFT, no exam key, no model answer). Course website rebuilt to academy standard with Latest and Transparency sections. Local Jarvis stack record published. 271 course files on main. Milestones verified: Phases 0–5 CLOSED, Phase 6 OPEN, Phase 7 awaits HgX's word.
+
 ## Open source from day one
 
 This project is built in the open as a matter of foundation, not as a release strategy. Every aim of the programme — doctrine, skills, contracts, reference implementation — is produced to be publishable, because a system that demands to be trusted must be inspectable. The boundary is absolute: **the system goes public; the principal's private life never does.**
