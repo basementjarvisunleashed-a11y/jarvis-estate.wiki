@@ -1,5 +1,11 @@
 # J.A.R.V.I.S. — an open-source operating system for personal AI
 
+## Current build — 2026-11-04
+
+Head on main: c48ade7. VERSION 1.2.1. Platform: Kali Linux on the internal drive, REA rea-agents@6.7.0. Course: OPERATOR PRIME, taught by HGX Academy, embedded in 1.0 (PR #64, PR #65 merged). 66 course files on main, including Dean packages batches 1–3 (38 drafts + 3 indexes) and the student pack (4 files + index: handbook, course document, worksheets L1–L20 all answers blank, lab reports L1–L20 no result pre-filled). Course website live at /course/. Phases 0–5 CLOSED, Phase 6 OPEN, Phase 7 awaits HgX's word. GitLab mirror pending token handover (issue #8).
+
+@basementjarvisu · basementjarvisunleashed@gmail.com
+
 **J**oint **A**mbient **R**eady **V**ariance **I**ntelligence **S**ystem
 
 **One principal. A federation of durable roles. Current facts, inspectable evidence, and human authority at every consequential boundary.**
