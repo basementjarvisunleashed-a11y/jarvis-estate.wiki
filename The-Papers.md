@@ -4,7 +4,7 @@ Four white papers describe the system. They are the doctrine; the running estate
 
 ## Paper I — Vision, Architecture, Doctrine (v1.2, 14 pages)
 
-The programme's founding document: what J.A.R.V.I.S. is, the five foundation principles, the Chief-of-Staff pattern, and the roadmap. v1.2 added the fifth principle — **open source from day one** — and a new Phase 8: publish the reference implementation.
+The programme's founding document: what J.A.R.V.I.S. is, the five foundation principles, the Chief-of-Staff pattern, and the roadmap. v1.2 added the fifth principle — **open source from day one**. Phase 7 awaits HgX's word and has NOT been opened.
 
 ## Paper II — Backend Technical (v1.1, 20 pages)
 
