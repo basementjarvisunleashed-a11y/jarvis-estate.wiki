@@ -50,4 +50,6 @@ Per its README, the kit is scaffolding and design only: nothing in it flashes fi
 - PR: https://github.com/basementjarvisunleashed-a11y/jarvis-estate/pull/62
 - Wiki: this page
 - Pages: https://basementjarvisunleashed-a11y.github.io/jarvis-estate/pr62-audit.html
-- Discussions and the J.A.R.V.I.S. Build-out board carry the same audit; links are added here once those posts are live.
+
+- Discussions: https://github.com/basementjarvisunleashed-a11y/jarvis-estate/discussions/85
+- Board: https://github.com/users/basementjarvisunleashed-a11y/projects/1/views/1?pane=issue&itemId=349185012
